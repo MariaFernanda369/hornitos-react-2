@@ -1,0 +1,28 @@
+.banner-texto {
+  width: 100%;
+  background: #e27a0a;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  overflow: hidden;
+}
+
+.banner-texto h2 {
+  font-size: 30px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  animation: fade 0.6s ease;
+}
+
+/* Animación elegante */
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
